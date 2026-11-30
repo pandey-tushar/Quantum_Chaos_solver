@@ -1,0 +1,68 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{https://doi.org/#1}
+
+\bibitem{ahmed2021closures}
+Ahmed, S.E., Pawar, S., San, O., Rasheed, A., Iliescu, T., Noack, B.R.: On
+  closures for reduced order models---a spectrum of first-principle to
+  machine-learned avenues. Physics of Fluids  \textbf{33},  091301 (2021)
+
+\bibitem{cordier2010pod}
+Cordier, L., Abou El~Majd, B., Favier, J.: Calibration of pod reduced-order
+  models using tikhonov regularization. International Journal for Numerical
+  Methods in Fluids  \textbf{63},  269--296 (2010)
+
+\bibitem{fujii2017}
+Fujii, K., Nakajima, K.: Harnessing disordered-ensemble quantum dynamics for
+  machine learning. Physical Review Applied  \textbf{8},  024030 (2017)
+
+\bibitem{jaeger2004harnessing}
+Jaeger, H., Haas, H.: Harnessing nonlinearity: Predicting chaotic systems and
+  saving energy in wireless communication. Science  \textbf{304},  78--80
+  (2004)
+
+\bibitem{kochkov2024neuralgcm}
+Kochkov, D., Yuval, J., Langmore, I., Norgaard, P., Smith, J., Mooers, G.,
+  Lottes, J., Rasp, S., et~al.: Neural general circulation models for weather
+  and climate. Nature  \textbf{630},  1060--1068 (2024)
+
+\bibitem{lam2023graphcast}
+Lam, R., Sanchez-Gonzalez, A., et~al.: Learning skillful medium-range global
+  weather forecasting. Science  \textbf{382},  1416--1421 (2023)
+
+\bibitem{lorenz1996}
+Lorenz, E.N.: Predictability: a problem partly solved. ECMWF Seminar on
+  Predictability  (1996)
+
+\bibitem{mcclean2018}
+McClean, J.R., Boixo, S., Smelyanskiy, V.N., Babbush, R., Neven, H.: Barren
+  plateaus in quantum neural network training landscapes. Nature Communications
+   \textbf{9}, ~4812 (2018)
+
+\bibitem{mujal2021}
+Mujal, P., Mart\'{i}nez-Pe\~{n}a, R., Nokkala, J., Garc\'{i}a-Beni, J., Giorgi,
+  G.L., Soriano, M., Zambrini, R.: Opportunities in quantum reservoir computing
+  and extreme learning machines. Advanced Quantum Technologies  \textbf{4}(8),
+  2100027 (2021)
+
+\bibitem{nakajima2019boosting}
+Nakajima, K., Fujii, K., Negoro, M., Mitarai, K., Kitagawa, M.: Boosting
+  computational power through spatial multiplexing in quantum reservoir
+  computing. Physical Review Applied  \textbf{11},  034021 (2019)
+
+\bibitem{pandey2026qrc}
+Pandey, T.: Fixed-reservoir vs. variational quantum architectures for chaotic
+  dynamics: Benchmarking {QRC} and {QPINN} on the {Lorenz} system. arXiv
+  preprint  \textbf{2604.23743} (2026)
+
+\bibitem{pathak2018model}
+Pathak, J., Hunt, B., Girvan, M., Lu, Z., Ott, E.: Model-free prediction of
+  large spatiotemporally chaotic systems from data: A reservoir computing
+  approach. Physical Review Letters  \textbf{120},  024102 (2018)
+
+\bibitem{takens1981}
+Takens, F.: Detecting strange attractors in turbulence. Lecture Notes in
+  Mathematics  \textbf{898},  366--381 (1981)
+
+\end{thebibliography}
